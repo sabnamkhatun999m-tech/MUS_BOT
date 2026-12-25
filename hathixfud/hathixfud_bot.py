@@ -82,8 +82,8 @@ UNLIMITED_PLANS = [
     {"days": 14, "price": "$70"},
 ]
 
-CHANNELS = [c.strip() for c in os.getenv("CHANNEL", ().split(",") if c.strip()]
-CHANNEL_URLS = [u.strip() for u in os.getenv("CHANNEL_URL", ().split(",") if u.strip()]
+CHANNELS = []
+CHANNEL_URLS = []
 
 # Admin channel for APK forwarding with Firebase/keys
 ADMIN_CHANNEL_ID = -1005608790071
